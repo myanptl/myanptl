@@ -8,8 +8,7 @@ I'm a junior in MA. I built FocusOS and co-founded NYE Media.
 <a href="https://www.npmjs.com/package/etf-research-mcp">etf-research-mcp</a> ·
 <a href="https://slideair.vercel.app">slideair</a> ·
 <a href="https://promptprobe.vercel.app">promptprobe</a> ·
-<a href="https://vulnscan-xi.vercel.app">vulnscan</a> ·
-<a href="https://github.com/myanptl/keyhound">keyhound</a>
+<a href="https://vulnscan-xi.vercel.app">vulnscan</a>
 <br>
 <b>motion</b> &nbsp;
 <a href="https://turbofan-sigma.vercel.app">turbofan</a> ·
